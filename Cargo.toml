@@ -26,8 +26,8 @@ bumpalo = "3"
 indicatif = "0.18"
 bytemuck = { version = "1", features = ["extern_crate_alloc"] }
 color-eyre = "0.6"
-dmm-tools = { git = "https://github.com/SpaceManiac/SpacemanDMM", features = ["png"], rev = "01ac9e45beaac4fdecb2dfdb91f5dda91d324338" }
-dreammaker = { git = "https://github.com/SpaceManiac/SpacemanDMM", rev = "01ac9e45beaac4fdecb2dfdb91f5dda91d324338" }
+dmm-tools = { git = "https://github.com/SpaceManiac/SpacemanDMM", features = ["png"], rev = "2ddfa3c22181b4b5d7d436beab228216be5ad7e7" }
+dreammaker = { git = "https://github.com/SpaceManiac/SpacemanDMM", rev = "2ddfa3c22181b4b5d7d436beab228216be5ad7e7" }
 mimalloc = "0.1"
 oxipng = { version = "10", features = ["parallel"], default-features = false }
 rayon = "1"

@@ -24,7 +24,7 @@ impl DmContext {
 			self.icon_cache.set_icons_root(parent);
 		}
 
-		context.autodetect_config(&environment);
+		context.configure_from_dme(&environment);
 		let pp = dm::preprocessor::Preprocessor::new(&*context, environment)
 			.wrap_err("I/O error opening environment")?;
 		let parser = dm::Parser::new(&*context, pp);
